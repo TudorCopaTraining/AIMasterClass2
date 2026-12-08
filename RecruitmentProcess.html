@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COPA | Identifying Process Waste in Recruitment &amp; Sales</title>
+    <link rel="stylesheet" href="Processwaste.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <span class="badge">COPA Level 4 AI &amp; Automation Practitioner | Process Improvement Fundamentals</span>
+            <h1>Topic 4: Identifying Process Waste</h1>
+            <p class="subtitle">Recruitment &amp; Sales Diagnostic Lab: Deconstruct Operational Friction &amp; Deploy Intelligent Automation</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Scenario Briefing -->
+        <section class="card intro-card">
+            <h2>The Challenge: Quarterly Recruitment &amp; Sales Pipeline Audit</h2>
+            <p>
+                Welcome to <strong>Apex Talent &amp; Commercial Solutions</strong> during a high-volume quarterly hiring drive and end-of-quarter enterprise sales push. Six critical process bottlenecks have been flagged across talent acquisition, business development, and commercial operations.
+            </p>
+            <p>
+                Your objective: <strong>Identify the core form of Lean waste</strong> for each recruitment or sales breakdown, then deploy the matching <strong>Intelligent Automation / AI intervention</strong> to accelerate pipeline velocity.
+            </p>
+            <div class="instructions-banner">
+                <strong>How to play:</strong> Click to select an automation fix card on the right, click the matching pipeline bottleneck on the left, and hit <strong>Deploy Intervention</strong> — or drag and drop directly onto the bottleneck card.
+            </div>
+        </section>
+
+        <!-- Simulation Grid -->
+        <div class="grid">
+            <!-- Left: Operational Bottlenecks (Lean Wastes) -->
+            <section class="card column">
+                <div class="column-header">
+                    <h2>⚠️ Pipeline Bottlenecks (Lean Wastes)</h2>
+                    <span class="counter" id="waste-counter">0 / 6 Solved</span>
+                </div>
+                <p class="section-help">Click or drop the correct intelligent remedy onto its matching recruitment or sales bottleneck below.</p>
+
+                <div class="metric-grid" id="bottlenecks-container">
+                    <!-- Waste 1: Waiting -->
+                    <div class="metric-card bad" id="waste-waiting" data-waste="waiting">
+                        <div class="waste-tag">1. Waiting</div>
+                        <h3 class="metric-title">Interview Scheduling &amp; Proposal Delays</h3>
+                        <p class="desc">Top software engineering candidates wait 9 days for hiring manager calendar slots, while hot inbound enterprise sales leads sit untouched for 48 hours before first contact.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+
+                    <!-- Waste 2: Over-processing -->
+                    <div class="metric-card bad" id="waste-overprocessing" data-waste="overprocessing">
+                        <div class="waste-tag">2. Over-Processing</div>
+                        <h3 class="metric-title">Manual CV Screening &amp; Call Note Re-Keying</h3>
+                        <p class="desc">Recruiters manually read 400+ PDF CVs line-by-line to copy skills into trackers, while Account Executives type 45-minute discovery call notes manually into CRM fields.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+
+                    <!-- Waste 3: Rework -->
+                    <div class="metric-card bad" id="waste-rework" data-waste="rework">
+                        <div class="waste-tag">3. Rework</div>
+                        <h3 class="metric-title">Incorrect Offers &amp; Rejected Sales Quotes</h3>
+                        <p class="desc">HR reissues employment contracts due to wrong salary bands and notice periods, while sales quotes bounce back from Finance because reps apply outdated discount tiers.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+
+                    <!-- Waste 4: Duplication -->
+                    <div class="metric-card bad" id="waste-duplication" data-waste="duplication">
+                        <div class="waste-tag">4. Duplication</div>
+                        <h3 class="metric-title">Siloed Candidate &amp; Client Records</h3>
+                        <p class="desc">Candidates enter their work history on the careers portal, repeat it during screening, and re-key it into HR onboarding, while sales and account teams maintain conflicting client spreadsheets.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+
+                    <!-- Waste 5: Excess Approvals -->
+                    <div class="metric-card bad" id="waste-approvals" data-waste="approvals">
+                        <div class="waste-tag">5. Excess Approvals</div>
+                        <h3 class="metric-title">Sign-Off Bottlenecks on Routine Terms</h3>
+                        <p class="desc">Deals stall at quarter-end while reps chase VP sign-off for standard 5% renewals, and recruiters wait days for director approval on pre-budgeted replacement job requisitions.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+
+                    <!-- Waste 6: Unnecessary Movement of Information -->
+                    <div class="metric-card bad" id="waste-movement" data-waste="movement">
+                        <div class="waste-tag">6. Unnecessary Movement of Info</div>
+                        <h3 class="metric-title">Fragmented Recruiter-to-Sales Handoffs</h3>
+                        <p class="desc">Hiring panel feedback is scattered across ad-hoc Teams chats and sticky notes, while closed-won deal scope is emailed informally to delivery teams and lost in inboxes.</p>
+                        <div class="solution-box hidden">
+                            <span class="solution-label">AI / Tech Remedy Deployed:</span>
+                            <p class="solution-text"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right: Remediation Solutions Toolkit -->
+            <section class="card column">
+                <div class="column-header">
+                    <h2>🛠️ Optimisation &amp; Automation Toolkit</h2>
+                </div>
+                <p class="section-help">Select or drag the appropriate intelligent solution to resolve the corresponding recruitment or sales waste:</p>
+
+                <div class="drag-container" id="solutions-container">
+                    <div class="drag-item" draggable="true" id="fix-waiting" data-match="waiting">
+                        <span class="icon">⏱️</span>
+                        <div class="item-text">
+                            <strong>AI Lead Routing &amp; Autonomous Interview Scheduling:</strong>
+                            <p>Instant AI lead scoring routes hot prospects to available reps in seconds, while calendar agents auto-book multi-panel interviews without email ping-pong.</p>
+                        </div>
+                    </div>
+
+                    <div class="drag-item" draggable="true" id="fix-overprocessing" data-match="overprocessing">
+                        <span class="icon">📄</span>
+                        <div class="item-text">
+                            <strong>Intelligent CV Parsing &amp; Conversation Intelligence:</strong>
+                            <p>NLP document extraction structures candidate CVs automatically, while meeting transcription AI logs call summaries, objections, and MEDDIC fields straight into the CRM.</p>
+                        </div>
+                    </div>
+
+                    <div class="drag-item" draggable="true" id="fix-rework" data-match="rework">
+                        <span class="icon">👁️</span>
+                        <div class="item-text">
+                            <strong>Automated CPQ Guardrails &amp; Dynamic Contract Validation:</strong>
+                            <p>Configure-Price-Quote rules block invalid discounts before generation, while schema-validated offer templates pull verified band and role data from HRIS.</p>
+                        </div>
+                    </div>
+
+                    <div class="drag-item" draggable="true" id="fix-duplication" data-match="duplication">
+                        <span class="icon">🔗</span>
+                        <div class="item-text">
+                            <strong>Bi-Directional ATS–HRIS &amp; CRM Master Data Sync:</strong>
+                            <p>Entity resolution and automated API connectors sync candidate profiles from application to onboarding and unify marketing, sales, and customer records.</p>
+                        </div>
+                    </div>
+
+                    <div class="drag-item" draggable="true" id="fix-approvals" data-match="approvals">
+                        <span class="icon">🛡️</span>
+                        <div class="item-text">
+                            <strong>Policy-as-Code Thresholds &amp; Deal Risk Scoring:</strong>
+                            <p>Automated business rules auto-approve standard discounts (&le;10%) and budgeted roles, escalating only non-standard margin or headcount exceptions.</p>
+                        </div>
+                    </div>
+
+                    <div class="drag-item" draggable="true" id="fix-movement" data-match="movement">
+                        <span class="icon">📡</span>
+                        <div class="item-text">
+                            <strong>Event-Driven Pipeline Triggers &amp; Structured Scorecards:</strong>
+                            <p>Structured digital interview scorecards auto-compile hiring packets, while a Closed-Won CRM event triggers automated project workspace and handover creation.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feedback-banner" id="feedback-banner" aria-live="polite"></div>
+
+                <div class="action-bar">
+                    <button id="deploy-btn" class="btn" disabled>Deploy Intervention</button>
+                    <button id="reset-btn" class="btn btn-secondary" onclick="resetSimulation()">Reset &amp; Shuffle</button>
+                </div>
+
+                <div id="completion-message" class="hidden">
+                    <div class="completion-icon">🏆</div>
+                    <h3>Recruitment &amp; Sales Pipeline Fully Optimised!</h3>
+                    <p>You have diagnosed all 6 forms of Lean process waste across talent acquisition and commercial operations, deploying targeted AI and low-code automation remedies to cut time-to-hire and accelerate deal velocity.</p>
+                    <button onclick="resetSimulation()" class="btn">Run Another Pipeline Audit</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div class="container">
+        <div class="sequence-banner">
+            <div>
+                <span class="sequence-tag">MC2 Masterclass Sequence</span>
+                <span class="sequence-sub">Ready for the next workshop task?</span>
+            </div>
+            <a href="fivewhys.html" class="btn-next-step">
+                <span>Proceed to Five Whys Root Cause Analysis</span> &rarr;
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 COPA Training | Level 4 AI &amp; Automation Practitioner — Topic 4: Identifying Process Waste.</p>
+        </div>
+    </footer>
+
+    <script>
+        const bottlenecksContainer = document.getElementById('bottlenecks-container');
+        const solutionsContainer = document.getElementById('solutions-container');
+        const metricCards = document.querySelectorAll('.metric-card');
+        const solutionItems = document.querySelectorAll('.drag-item');
+        const deployBtn = document.getElementById('deploy-btn');
+        const feedbackBanner = document.getElementById('feedback-banner');
+        const counterEl = document.getElementById('waste-counter');
+        const completionEl = document.getElementById('completion-message');
+
+        let selectedFix = null;
+        let selectedBottleneck = null;
+        let solvedCount = 0;
+
+        function showFeedback(message, type = 'success') {
+            feedbackBanner.textContent = message;
+            feedbackBanner.className = `feedback-banner show ${type}`;
+            clearTimeout(feedbackBanner.timer);
+            feedbackBanner.timer = setTimeout(() => {
+                feedbackBanner.className = 'feedback-banner';
+            }, 3500);
+        }
+
+        function checkMatch(solutionEl, bottleneckEl) {
+            const solutionMatch = solutionEl.getAttribute('data-match');
+            const targetWaste = bottleneckEl.getAttribute('data-waste');
+
+            if (solutionMatch === targetWaste) {
+                bottleneckEl.classList.remove('bad', 'selected-target', 'drag-hover');
+                bottleneckEl.classList.add('good');
+
+                const remedyText = solutionEl.querySelector('.item-text strong').textContent;
+                const remedyBox = bottleneckEl.querySelector('.solution-box');
+                bottleneckEl.querySelector('.solution-text').textContent = remedyText;
+                remedyBox.classList.remove('hidden');
+
+                solutionEl.classList.remove('selected');
+                solutionEl.style.display = 'none';
+
+                if (selectedFix === solutionEl) selectedFix = null;
+                if (selectedBottleneck === bottleneckEl) selectedBottleneck = null;
+
+                solvedCount++;
+                counterEl.textContent = `${solvedCount} / 6 Solved`;
+                showFeedback(`✓ Correct! Deployed: ${remedyText}`, 'success');
+
+                if (solvedCount === 6) {
+                    completionEl.classList.remove('hidden');
+                    solutionsContainer.style.display = 'none';
+                    deployBtn.parentElement.style.display = 'none';
+                }
+            } else {
+                bottleneckEl.classList.add('shake');
+                setTimeout(() => bottleneckEl.classList.remove('shake'), 450);
+                showFeedback('✗ That intervention does not target this specific process waste. Re-examine the root cause!', 'error');
+            }
+
+            updateDeployBtnState();
+        }
+
+        function updateDeployBtnState() {
+            deployBtn.disabled = !(selectedFix && selectedBottleneck);
+        }
+
+        solutionItems.forEach(item => {
+            item.addEventListener('click', () => {
+                if (selectedFix === item) {
+                    item.classList.remove('selected');
+                    selectedFix = null;
+                } else {
+                    solutionItems.forEach(i => i.classList.remove('selected'));
+                    item.classList.add('selected');
+                    selectedFix = item;
+                }
+                updateDeployBtnState();
+            });
+
+            item.addEventListener('dragstart', (e) => {
+                e.dataTransfer.setData('text/plain', item.id);
+            });
+        });
+
+        metricCards.forEach(card => {
+            card.addEventListener('click', () => {
+                if (card.classList.contains('good')) return;
+
+                if (selectedBottleneck === card) {
+                    card.classList.remove('selected-target');
+                    selectedBottleneck = null;
+                } else {
+                    metricCards.forEach(c => c.classList.remove('selected-target'));
+                    card.classList.add('selected-target');
+                    selectedBottleneck = card;
+                }
+                updateDeployBtnState();
+            });
+
+            card.addEventListener('dragover', (e) => {
+                if (!card.classList.contains('good')) {
+                    e.preventDefault();
+                    card.classList.add('drag-hover');
+                }
+            });
+
+            card.addEventListener('dragleave', () => {
+                card.classList.remove('drag-hover');
+            });
+
+            card.addEventListener('drop', (e) => {
+                e.preventDefault();
+                card.classList.remove('drag-hover');
+                if (card.classList.contains('good')) return;
+
+                const draggedId = e.dataTransfer.getData('text/plain');
+                const draggedItem = document.getElementById(draggedId);
+                if (draggedItem) {
+                    checkMatch(draggedItem, card);
+                }
+            });
+        });
+
+        deployBtn.addEventListener('click', () => {
+            if (selectedFix && selectedBottleneck) {
+                checkMatch(selectedFix, selectedBottleneck);
+            }
+        });
+
+        function shuffleChildren(container) {
+            const children = Array.from(container.children);
+            for (let i = children.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [children[i], children[j]] = [children[j], children[i]];
+            }
+            children.forEach(c => container.appendChild(c));
+        }
+
+        function resetSimulation() {
+            solvedCount = 0;
+            selectedFix = null;
+            selectedBottleneck = null;
+            counterEl.textContent = '0 / 6 Solved';
+            feedbackBanner.className = 'feedback-banner';
+            completionEl.classList.add('hidden');
+            solutionsContainer.style.display = 'flex';
+            deployBtn.parentElement.style.display = 'flex';
+            deployBtn.disabled = true;
+
+            solutionItems.forEach(item => {
+                item.style.display = 'flex';
+                item.classList.remove('selected');
+            });
+
+            metricCards.forEach(card => {
+                card.classList.remove('good', 'selected-target', 'drag-hover');
+                card.classList.add('bad');
+                const remedyBox = card.querySelector('.solution-box');
+                remedyBox.classList.add('hidden');
+                card.querySelector('.solution-text').textContent = '';
+            });
+
+            shuffleChildren(bottlenecksContainer);
+            shuffleChildren(solutionsContainer);
+        }
+
+        shuffleChildren(bottlenecksContainer);
+        shuffleChildren(solutionsContainer);
+    </script>
+</body>
+</html>
